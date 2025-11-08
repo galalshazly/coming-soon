@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "name": "حافظة هاتف سيليكون",
+    "nameEn": "Silicone Phone Case",
+    "description": "حافظة هاتف عالية الجودة مصنوعة من السيليكون الناعم، توفر حماية ممتازة لهاتفك مع تصميم أنيق وعصري",
+    "price": 49.99,
+    "category": "cases",
+    "image": "/uploads/case1.jpg",
+    "stock": 50,
+    "featured": true
+  },
+  {
+    "id": "2",
+    "name": "شاحن سريع 20 واط",
+    "nameEn": "20W Fast Charger",
+    "description": "شاحن سريع بقوة 20 واط مع تقنية الشحن السريع، متوافق مع جميع الأجهزة الذكية",
+    "price": 89.99,
+    "category": "chargers",
+    "image": "/uploads/charger1.jpg",
+    "stock": 30,
+    "featured": true
+  },
+  {
+    "id": "3",
+    "name": "سماعات بلوتوث لاسلكية",
+    "nameEn": "Wireless Bluetooth Earphones",
+    "description": "سماعات بلوتوث عالية الجودة مع صوت نقي وبطارية تدوم طويلاً، مثالية للاستماع للموسيقى والمكالمات",
+    "price": 199.99,
+    "category": "earphones",
+    "image": "/uploads/earphones1.jpg",
+    "stock": 25,
+    "featured": true
+  },
+  {
+    "id": "4",
+    "name": "واقي شاشة زجاجي",
+    "nameEn": "Tempered Glass Screen Protector",
+    "description": "واقي شاشة من الزجاج المقوى، يحمي شاشة هاتفك من الخدوش والكسر مع الحفاظ على وضوح الشاشة",
+    "price": 29.99,
+    "category": "screen-protectors",
+    "image": "/uploads/screen1.jpg",
+    "stock": 100,
+    "featured": false
+  },
+  {
+    "id": "5",
+    "name": "حامل هاتف للسيارة",
+    "nameEn": "Car Phone Holder",
+    "description": "حامل هاتف مغناطيسي للسيارة، سهل التركيب والاستخدام، يثبت الهاتف بشكل آمن أثناء القيادة",
+    "price": 59.99,
+    "category": "accessories",
+    "image": "/uploads/holder1.jpg",
+    "stock": 40,
+    "featured": false
+  },
+  {
+    "id": "6",
+    "name": "كابل شحن USB-C",
+    "nameEn": "USB-C Charging Cable",
+    "description": "كابل شحن عالي الجودة بطول 2 متر، متين ومقاوم للتلف، يدعم الشحن السريع ونقل البيانات",
+    "price": 39.99,
+    "category": "cables",
+    "image": "/uploads/cable1.jpg",
+    "stock": 80,
+    "featured": false
+  }
+]

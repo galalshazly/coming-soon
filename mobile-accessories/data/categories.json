@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cases",
+    "name": "حافظات",
+    "nameEn": "Cases",
+    "description": "حافظات هواتف بتصاميم متنوعة"
+  },
+  {
+    "id": "chargers",
+    "name": "شواحن",
+    "nameEn": "Chargers",
+    "description": "شواحن سريعة ولاسلكية"
+  },
+  {
+    "id": "earphones",
+    "name": "سماعات",
+    "nameEn": "Earphones",
+    "description": "سماعات سلكية ولاسلكية"
+  },
+  {
+    "id": "screen-protectors",
+    "name": "واقيات الشاشة",
+    "nameEn": "Screen Protectors",
+    "description": "واقيات شاشة زجاجية وبلاستيكية"
+  },
+  {
+    "id": "accessories",
+    "name": "إكسسوارات",
+    "nameEn": "Accessories",
+    "description": "إكسسوارات متنوعة للهواتف"
+  },
+  {
+    "id": "cables",
+    "name": "كابلات",
+    "nameEn": "Cables",
+    "description": "كابلات شحن ونقل بيانات"
+  }
+]
